@@ -4,7 +4,7 @@ import { expect, test } from 'vitest'
 import { render } from "@testing-library/preact";
 import "@testing-library/jest-dom/vitest";
 
-import resumeDataObj from "../components/defaultResumeDataTemplate";
+import resumeDataObj from "../data/defaultResumeDataTemplate.js"
 
 
 import Header from "../components/Header";
