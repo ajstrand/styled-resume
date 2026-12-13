@@ -28,7 +28,7 @@ test.each([
   for (const [index, entry] of entries.entries()) {
     const job = jobs[index]
     expect(within(entry).getByText(job.companyName)).toBeInTheDocument()
-    expect(within(entry).getByText(multiColumn ? `${job.jobTitle},` : job.jobTitle)).toBeInTheDocument()
+    expect(within(entry).getByText(job.jobTitle)).toBeInTheDocument()
     expect(within(entry).getByText(multiColumn ? `- ${job.dateRange}` : job.dateRange)).toBeInTheDocument()
     const list = within(entry).getByRole('list')
     const tasks = within(list).queryAllByRole('listitem')
