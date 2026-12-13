@@ -23,13 +23,13 @@
 }
 
 .section-header {
-  font-weight: 600;
-  font-family: 'Yantramanav', sans-serif;
+  font-weight: var(--headingFontWeight);
+  font-family: var(--headingFontFamily);
   font-size: var(--headerPrimarySize);
-  color: #000000;
+  color: var(--sectionHeaderColor);
   text-transform: capitalize;
-  border-bottom: 1px solid;
-  margin-bottom: -5px;
+  border-bottom: 0.0625rem solid;
+  margin-bottom: -0.3125rem;
 }
 
 @media print {
@@ -40,10 +40,10 @@
 }
 
 .section-header-no-border {
-  font-weight: 600;
-  font-family: 'Yantramanav', sans-serif;
+  font-weight: var(--headingFontWeight);
+  font-family: var(--headingFontFamily);
   font-size: var(--headerPrimarySize);
-  color: #000000;
+  color: var(--sectionHeaderColor);
   text-transform: capitalize;
 }
 

@@ -1,25 +1,24 @@
 .education-details span {
   margin-right: 2em;
-  font-weight: 500;
-  font-family: 'Khula', sans-serif;
+  font-weight: var(--bodyFontWeight);
+  font-family: var(--bodyFontFamily);
   list-style-type: none;
 }
 
 @media print {
   .education-details {
     width: 15em;
-    margin-top: 0.5em;
+    margin-top: var(--smallSpacing);
   }
-  
+
   .education-details span {
-    /* font-size: 1rem; */
-    font-size: 10px;
+    font-size: var(--printDetailSize);
     flex-direction: row;
     display: flex;
-    margin-right: 1em;
+    margin-right: var(--primarySpacing);
   }
-  
+
   .education-details span div {
-    margin-right: 1em;
+    margin-right: var(--primarySpacing);
   }
 }

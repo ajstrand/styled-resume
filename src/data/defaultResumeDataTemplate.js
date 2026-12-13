@@ -16,7 +16,7 @@ const defaultResumeDataObj = {
   experience: [
     {
       companyName: "Tech Co.",
-      dateRange: "June 201XX - Present",
+      dateRange: "June 202X - Present",
       jobTitle: "Team Lead",
       jobDescription: [
         {
@@ -35,7 +35,7 @@ const defaultResumeDataObj = {
     },
     {
       companyName: "Software Corp",
-      dateRange: "May 201XX - September 20XX",
+      dateRange: "May 201X - September 20XX",
       jobTitle: "Software Engineer",
       jobDescription: [
         {
@@ -53,22 +53,22 @@ const defaultResumeDataObj = {
       ],
     },
   ],
-  projects: [
-    {
-      dateRange: "June 20XX",
-      title: "Loren ipsum",
-      desc: `Ex novum deserunt consetetur mea, his te dolores constituto,
-            ea vivendum percipitur efficiantur sit. Quo ei ipsum assentior. Te eos viris elitr,
-            te atqui possit quo. `,
-    },
-    {
-      dateRange: "October 20XX",
-      title: "Loren ipsum",
-      desc: `Ex novum deserunt consetetur mea, his te dolores constituto,
-            ea vivendum percipitur efficiantur sit. Quo ei ipsum assentior. Te eos viris elitr,
-            te atqui possit quo. `,
-    },
-  ],
+  // projects: [
+  //   {
+  //     dateRange: "June 20XX",
+  //     title: "Loren ipsum",
+  //     desc: `Ex novum deserunt consetetur mea, his te dolores constituto,
+  //           ea vivendum percipitur efficiantur sit. Quo ei ipsum assentior. Te eos viris elitr,
+  //           te atqui possit quo. `,
+  //   },
+  //   {
+  //     dateRange: "October 20XX",
+  //     title: "Loren ipsum",
+  //     desc: `Ex novum deserunt consetetur mea, his te dolores constituto,
+  //           ea vivendum percipitur efficiantur sit. Quo ei ipsum assentior. Te eos viris elitr,
+  //           te atqui possit quo. `,
+  //   },
+  // ],
   skills: [
     "JavaScript",
     "TypeScript",

@@ -1,23 +1,23 @@
 .skills-styles {
-  font-weight: 500;
-  font-family: 'Khula', sans-serif;
+  font-weight: var(--bodyFontWeight);
+  font-family: var(--bodyFontFamily);
 }
 
 @media print {
   .skills-styles {
     display: flex;
-    font-size: 0.7rem;
+    font-size: var(--skillsCompactSize);
     width: 90%;
-    margin-top: 0.5em;
+    margin-top: var(--smallSpacing);
   }
 }
 
 @media screen and (max-width: 30em) {
   .skills-styles {
-    margin-left: 0.5em;
-    font-size: 0.7rem;
+    margin-left: var(--smallSpacing);
+    font-size: var(--skillsCompactSize);
     flex-direction: row;
     display: flex;
-    margin-right: 1em;
+    margin-right: var(--primarySpacing);
   }
 }

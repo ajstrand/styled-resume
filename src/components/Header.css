@@ -1,6 +1,6 @@
 .description {
-  font-weight: 500;
-  font-family: 'Khula', sans-serif;
+  font-weight: var(--bodyFontWeight);
+  font-family: var(--bodyFontFamily);
   list-style-type: none;
   font-size: 1rem;
   color: var(--textSecondaryColor);
@@ -12,9 +12,9 @@
 
 .contact-name {
   text-transform: capitalize;
-  font-family: 'Yantramanav', sans-serif;
-  font-weight: 600;
-  color: white;
+  font-family: var(--headingFontFamily);
+  font-weight: var(--headingFontWeight);
+  color: var(--headerTextColor);
 
   @media screen and (min-width: 30em) {
     padding-top: unset;
@@ -22,7 +22,7 @@
   }
 
   @media print {
-    font-size: 1.2rem;
+    font-size: var(--headerPrintSize);
   }
 }
 
@@ -37,44 +37,44 @@
   }
 
   @media print {
-    font-size: 1.2rem;
+    font-size: var(--headerPrintSize);
     display: flex;
     flex-direction: row;
     width: fit-content;
 
     li {
-      margin: 1em;
+      margin: var(--primarySpacing);
     }
   }
 }
 
 .contact-details-anchor-tag {
   text-decoration: none;
-  color: white;
+  color: var(--headerTextColor);
 }
 
 .header-base {
-  font-family: 'Yantramanav', sans-serif;
+  font-family: var(--headingFontFamily);
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
   background-color: var(--accentColor);
   height: fit-content;
-  padding: 1em;
+  padding: var(--primarySpacing);
 
   @media screen and (min-width: 30em) {
     flex-basis: auto;
-    padding: 0 20px;
+    padding: 0 1.25rem;
     flex-direction: row;
     justify-content: space-between;
   }
 
   @media print {
-    height: 10px;
+    height: 0.4rem;
     flex-direction: row;
     align-items: center;
     justify-content: center;
-    font-size: 1rem;
+    font-size: var(--headerPrintSize);
   }
 }

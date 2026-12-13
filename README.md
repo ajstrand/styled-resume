@@ -27,6 +27,21 @@ class Example extends Component {
 }
 ```
 
+## Static generation
+
+Run `npm run generate` to build and prerender the static site in `dist/static`.
+After the initial build, `npm run prerender` can be repeated to update its HTML.
+If the existing HTML predates prerender markers, run `npm run generate` again.
+
+## Styling
+
+Shared component colors, typography, and spacing are defined in
+`src/styles/tokens.css`. Primitive tokens hold values; semantic tokens alias
+them by design role and are used by component styles. Override semantic tokens
+on `:root` to customize a role. Component pixel values use `rem` (16px = 1rem),
+so they scale with the root font size. The `--space-1` through `--space-9`
+tokens follow the Radix UI spacing scale, in `rem`.
+
 ## Acknowledgments
 
 The original design for this resume template comes from and is copyright of [isabelacmor](https://github.com/isabelacmor)
