@@ -25,11 +25,5 @@ yarn-error.log*
 
 *.log
 
-src/components/testResumeData.js
-src/components/myResumeData.js
-src/components/myResumeData.js.txt
-
-../.DS_Store
-
-yarn.lock
-package-lock.json
+src/data/resume-data.js
+src/data/full-resume.js

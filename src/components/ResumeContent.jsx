@@ -31,12 +31,19 @@ const Block = (props) => {
   ) : null
 }
 
-const SummarySection = ({ children }) => {
+const SummaryText = `Senior software engineer with 
+over ten years of experience building 
+accessible web interfaces and applications. 
+Experienced with React, TypeScript, and 
+building and maintaining APIs.`
+
+const SummarySection = ({ text }) => {
   return (
     <div
       className="summary-section"
     >
-      {children}
+      <h4>Summary</h4>
+      <p>{text}</p>
     </div>
   )
 }
@@ -49,14 +56,7 @@ const ResumeContent = (props) => {
     <div className='grid-container'>
       <Header theme={localTheme} config={config.header} />
       <div className='resume-body'>
-        <SummarySection>
-          <h4>Summary</h4>
-          <p>
-            Full-stack software engineer with ten years of experience developing
-            accessible user interfaces and web applications for
-            companies in the insurance, finance, advertising and retail sectors.
-          </p>
-        </SummarySection>
+        <SummarySection text={SummaryText} />
         <Block theme={localTheme} componentType='experience' config={config} />
         <div className='two-column-section'>
           <div className='plain-left-column'>
@@ -67,7 +67,7 @@ const ResumeContent = (props) => {
             />
           </div>
           <div className='plain-right-column'>
-            <Block componentType='skills' config={config} />
+            <Block theme={localTheme} componentType='skills' config={config} />
           </div>
         </div>
       </div>

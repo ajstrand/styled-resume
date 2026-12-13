@@ -1,11 +1,52 @@
 :root {
-    --accentColor:#BC3463;
-    --textPrimaryColor:#5a5757;
-    --textSecondaryColor: #737373;
+    --colorRose: #BC3463;
+    --colorGrayDark: #5a5757;
+    --colorGrayMedium: #737373;
+    --colorWhite: white;
+    --colorBlack: black;
 
-    --headerPrimarySize: 1em;
-    --primarySpacing: 1em;
-    --smallSpacing: 0.5em;
-      
+    --fontYantramanav: 'Yantramanav', sans-serif;
+    --fontKhula: 'Khula', sans-serif;
+    --fontWeightSemibold: 600;
+    --fontWeightMedium: 500;
+    --fontSize100: 1rem;
+    --fontSize120: 1.2rem;
+    --fontSize0625: 0.625rem;
+    --fontSize070: 0.7rem;
+
+    --space-xtra-small: 0.1rem;
+
+    --space-1: 0.25rem;
+    --space-2: 0.5rem;
+    --space-3: 0.75rem;
+    --space-4: 1rem;
+    --space-5: 1.5rem;
+    --space-6: 2rem;
+    --space-7: 2.5rem;
+    --space-8: 3rem;
+    --space-9: 4rem;
+
+    --accentColor: var(--colorRose);
+    --textPrimaryColor: var(--colorGrayDark);
+    --textSecondaryColor: var(--colorGrayMedium);
+    --headerTextColor: var(--colorWhite);
+    --sectionHeaderColor: var(--colorBlack);
+    --listBackgroundColor: var(--colorBlack);
+
+    --headingFontFamily: var(--fontYantramanav);
+    --bodyFontFamily: var(--fontKhula);
+    --headingFontWeight: var(--fontWeightSemibold);
+    --bodyFontWeight: var(--fontWeightMedium);
+    --headerPrimarySize: var(--fontSize100);
+    --headerPrintSize: var(--fontSize100);
+    --printDetailSize: var(--fontSize0625);
+    --skillsCompactSize: var(--fontSize070);
+
+    --primarySpacing: var(--space-4);
+    --smallSpacing: var(--space-xtra-small);
+    --summaryItemSpacing: var(--space-1);
+    --experienceMetadataSpacing: var(--space-1);
+    --listTopSpacing: var(--space-1);
+    --listIndent: var(--space-4);
+    --jobTitleSpacing: var(--space-2);
 }
-

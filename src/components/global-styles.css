@@ -2,15 +2,16 @@
 
   .summary-section {
       h4 {
-          font-family: 'Yantramanav', sans-serif;
-          margin: 0.2em;
-        }
-        p {
-          font-family: 'Yantramanav', sans-serif;
+          font-family: var(--headingFontFamily);
+          margin: var(--summaryItemSpacing);
+      }
 
-          margin: 0.2em;
+      p {
+          font-family: var(--headingFontFamily);
+
+          margin: var(--summaryItemSpacing);
           font-size: 0.7rem;
-        }
+      }
   }
 
   .resume-body {

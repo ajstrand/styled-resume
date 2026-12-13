@@ -1,25 +1,33 @@
-import { generateAllColumns } from './BuildColumns.jsx'
-import './ExperienceSection.css'
+import AllColumns from './BuildColumns.jsx';
+import './ExperienceSection.css';
 
-const ExperienceSection = (props) => {
-  const { config } = props
-  const list = config.map((job) => {
-    const { companyName, dateRange, jobTitle, jobDescription } = job
+const CreateSingleColumnJSX = ({ jobTitle, companyName, dateRange, jobTasks }) => (
+  <div className="experience-project-item">
+    <h3 className="experience-job-title-single">{jobTitle}</h3>
+    <h3 className="experience-company-name-single">{companyName}</h3>
+    <h4 className="experience-date-range-single">{dateRange}</h4>
+    <ul className="list column-description">{jobTasks}</ul>
+  </div>
+);
 
-    const jobTasks = jobDescription
-      ? jobDescription.map((item, index) => {
-          const desc = <li key={index.toString()}>{item.text}</li>
-          return desc
-        })
-      : null
-    const jsx = (
-      <div key={companyName.toString()} className="experience-project-item">
-        {generateAllColumns(companyName, dateRange, jobTitle, jobTasks, 'ul')}
-      </div>
-    )
-    return jsx
-  })
-  return list
+const CreateJob = ({ multiColumn, companyName, dateRange, jobTitle, jobDescription }) => {
+  const jobTasks = jobDescription?.map((item, index) => (
+    <li key={index}>{item.text}</li>
+  ))
+
+  return (
+    <div className="experience-project-item">
+      {multiColumn
+        ? <AllColumns jobTitle={jobTitle} companyName={companyName}
+          dateRange={dateRange} jobTasks={jobTasks} modifier='ul' />
+        : <CreateSingleColumnJSX jobTitle={jobTitle} companyName={companyName}
+          dateRange={dateRange} jobTasks={jobTasks} />}
+    </div>
+  )
 }
+
+const ExperienceSection = ({ config, multiColumn }) => config.map((job, index) => (
+  <CreateJob key={index} {...job} multiColumn={multiColumn} />
+))
 
 export default ExperienceSection

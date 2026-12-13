@@ -1,10 +1,8 @@
 import './Header.css'
 import { useState, useEffect } from 'preact/hooks'
 
-const Header = (props) => {
-  const { name, site, emailLabel, emailLinkValue, phone } = props.config
-
-  const { theme } = props
+const Header = ({ config, theme }) => {
+  const { name, site, emailLabel, emailLinkValue } = config
 
   const [localTheme, setData] = useState(theme)
 
@@ -16,16 +14,17 @@ const Header = (props) => {
   const list = [
     { label: site, href: site },
     { label: emailLabel, href: emailLinkValue },
-    { label: phone }
+
   ]
   let content
-  const objectNotEmpty = Object.keys(props).length > 0
+  const objectNotEmpty = Object.keys(config).length > 0
   if (objectNotEmpty) {
     const DetailsList = list.map((dataToRender) => {
+      if (!dataToRender?.label) return null
       return (
-        <li key={dataToRender.label.toString()}>
-          <a className="contact-details-anchor-tag" href={dataToRender.href} target='_blank'>
-            {dataToRender.label}
+        <li key={dataToRender?.label}>
+          <a className="contact-details-anchor-tag" href={dataToRender?.href} target='_blank'>
+            {dataToRender?.label}
           </a>
         </li>
       )

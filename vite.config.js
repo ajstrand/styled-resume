@@ -8,17 +8,20 @@ export default defineConfig({
     jsxFactory: 'h',
     jsxFragment: 'Fragment',
   },
-  resolve:{
-    alias:{
+  resolve: {
+    alias: {
       "react": path.resolve(__dirname, './node_modules/preact/compat'),
       "react-dom": path.resolve(__dirname, './node_modules/preact/compat'),
       "react-dom/test-utils": path.resolve(__dirname, "./node_modules/preact/test-utils")
       //"react/jsx-runtime": "preact/jsx-runtime"
     },
   },
+  test: {
+    environment: 'jsdom'
+  },
   plugins: [preact()],
   build: {
-    cssMinify:true,
+    cssMinify: true,
 
     minify: true
   }

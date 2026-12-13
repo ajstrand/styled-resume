@@ -1,40 +1,78 @@
 .experience-project-item {
   display: flex;
   flex-direction: column;
-  flex-basis: 90vw;
 }
 
-@media screen and (min-width: 30em) {
+/* @media screen and (min-width: 30em) {
   .experience-project-item {
     display: grid;
     grid-template-areas: 'title description';
     grid-gap: var(--primarySpacing);
-    grid-template-columns: minmax(auto, 135px) 1fr;
+    grid-template-columns: minmax(auto, 8.4375rem) 1fr;
   }
+} */
+
+.experience-job-title-single {
+  margin: var(--experienceMetadataSpacing) 0;
+  font-size: 1.2rem;
+  font-weight: bold;
+}
+
+.experience-company-name-single {
+  margin: var(--experienceMetadataSpacing) 0;
+  font-size: 1rem;
+  font-weight: bold;
+}
+
+.experience-date-range-single {
+  margin: var(--experienceMetadataSpacing) 0;
+  font-size: 0.9rem;
+  font-style: italic;
 }
 
 @media print {
   .experience-project-item {
     margin-top: 0.5rem;
   }
-  
+
+  .experience-section > .experience-project-item {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  .experience-section > .experience-project-item + .experience-project-item {
+    margin-top: var(--space-1);
+  }
+
+  .experience-job-title-single,
+  .experience-company-name-single {
+    margin: 0.125rem 0;
+  }
+
+  .experience-date-range-single {
+    margin-bottom: 0.125rem;
+  }
+
   .experience-project-item ul.list {
-    margin-top: 0.3em !important;
+    margin-top: 0.1em !important;
     padding-left: 1.1em;
     margin-bottom: 0;
-
   }
-  
+
   .experience-project-item .details {
     flex-direction: row;
     display: flex;
-    margin-right: 1em;
+    margin-right: var(--primarySpacing);
   }
-  
+
   .experience-project-item .details div {
     margin-right: 0.2em;
-    font-size: 1rem;
-    /* font-size: 10px; */
+    font-size: var(--printDetailSize);
     flex-direction: row;
+  }
+
+  .experience-project-item .details .plain-right-column-title,
+  .experience-project-item .details .plain-left-column-name {
+    margin-right: 0.1em;
   }
 }
